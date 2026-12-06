@@ -110,20 +110,24 @@
       "src": "https://github.com/iamcco/markdown-preview.nvim"
     },
     "mason-lspconfig.nvim": {
-      "rev": "a979821a975897b88493843301950c456a725982",
-      "src": "https://github.com/williamboman/mason-lspconfig.nvim"
+      "rev": "761d376b5fbe6b21f659432ffadc1205c660176c",
+      "src": "https://github.com/mason-org/mason-lspconfig.nvim"
     },
     "mason-tool-installer.nvim": {
       "rev": "443f1ef8b5e6bf47045cb2217b6f748a223cf7dc",
       "src": "https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim"
     },
     "mason.nvim": {
-      "rev": "44d1e90e1f66e077268191e3ee9d2ac97cc18e65",
-      "src": "https://github.com/williamboman/mason.nvim"
+      "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
+      "src": "https://github.com/mason-org/mason.nvim"
+    },
+    "maximize.nvim": {
+      "rev": "d688b66344b03ee6e5a32a0a40af85d174490af8",
+      "src": "https://github.com/declancm/maximize.nvim"
     },
     "mini.icons": {
-      "rev": "5b9076dae1bfbe47ba4a14bc8b967cde0ab5d77e",
-      "src": "https://github.com/echasnovski/mini.icons"
+      "rev": "5d58117d176c133f4cb5585ec8cb3450881c89a0",
+      "src": "https://github.com/nvim-mini/mini.icons"
     },
     "neo-tree.nvim": {
       "rev": "9d6826582a3e8c84787bd7355df22a2812a1ad59",
@@ -140,7 +144,7 @@
     },
     "nord-vim": {
       "rev": "f13f5dfbb784deddbc1d8195f34dfd9ec73e2295",
-      "src": "https://github.com/arcticicestudio/nord-vim"
+      "src": "https://github.com/nordtheme/vim"
     },
     "nord.nvim": {
       "rev": "07647ad23e5b7fc1599a841dcd8f173b9aeb0419",
@@ -163,8 +167,8 @@
       "src": "https://github.com/hrsh7th/nvim-cmp"
     },
     "nvim-colorizer.lua": {
-      "rev": "ef211089af881bea206c7aa3f2693a81feee7e90",
-      "src": "https://github.com/NvChad/nvim-colorizer.lua"
+      "rev": "72a05f62c52241bc7441c820eb53946f92b2e6a4",
+      "src": "https://github.com/catgoose/nvim-colorizer.lua"
     },
     "nvim-lspconfig": {
       "rev": "4d0724be90b633ddce51b328a631060e6acd7d66",
@@ -242,10 +246,6 @@
     "vim-enfocado": {
       "rev": "2a8fffdff1a20473f0fbacef10f2fb356e039b31",
       "src": "https://github.com/wuelnerdotexe/vim-enfocado.git"
-    },
-    "vim-maximizer": {
-      "rev": "2e54952fe91e140a2e69f35f22131219fcd9c5f1",
-      "src": "https://github.com/szw/vim-maximizer"
     },
     "vim-nightfly-colors": {
       "rev": "3b48dc0c5921f899aeb1e6e61b77b9345888a2f7",

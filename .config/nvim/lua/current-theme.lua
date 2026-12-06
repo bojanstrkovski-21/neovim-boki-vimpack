@@ -1,1 +1,1 @@
-vim.cmd("colorscheme archboki_nvim")
+vim.cmd("colorscheme dracula")

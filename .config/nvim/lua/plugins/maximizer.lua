@@ -1,1 +1,2 @@
-vim.keymap.set("n", "<leader>sm", ":MaximizerToggle<CR>", {})
+require("maximize").setup()
+vim.keymap.set("n", "<leader>sm", "<cmd>Maximize<CR>", {})
