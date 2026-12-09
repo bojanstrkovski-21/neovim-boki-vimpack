@@ -46,7 +46,6 @@ vim.pack.add({
   { src = 'https://github.com/windwp/nvim-autopairs' },
   { src = "https://github.com/catgoose/nvim-colorizer.lua" },
   { src = "https://github.com/ibhagwan/fzf-lua" },
-  { src = "https://github.com/nvim-lualine/lualine.nvim" },
   { src = "https://github.com/romgrk/barbar.nvim" },
   { src = "https://github.com/nvim-tree/nvim-web-devicons" },
   { src = "https://github.com/MeanderingProgrammer/render-markdown.nvim" },
@@ -56,8 +55,8 @@ vim.pack.add({
   { src = "https://github.com/goolord/alpha-nvim" },
   { src = "https://github.com/nvim-mini/mini.icons" },
   { src = "https://github.com/iamcco/markdown-preview.nvim", build = "cd app && npx --yes yarn install" },
-  { src = "https://github.com/nvim-neo-tree/neo-tree.nvim", version = "v3.x" },
-  { src = "https://github.com/stevearc/oil.nvim" },
+--  { src = "https://github.com/nvim-neo-tree/neo-tree.nvim", version = "v3.x" },
+  -- { src = "https://github.com/stevearc/oil.nvim" },
   { src = "https://github.com/kylechui/nvim-surround", version = "v4.0.4" },
   { src = "https://github.com/xiyaowong/transparent.nvim" },
   { src = "https://github.com/declancm/maximize.nvim" },
@@ -74,12 +73,13 @@ require("plugins.fzf")
 require("plugins.noice")
 require("plugins.render-markdown")
 require("plugins.barbar")
-require("plugins.lualine")
+require("plugins.archboki-statusline")
 require("plugins.alpha")
 require("plugins.markdown-preview")
-require("plugins.neotree")
-require("plugins.oil")
+-- require("plugins.neotree")
+-- require("plugins.oil")
 require("plugins.surround")
 require("plugins.transparent")
 require("plugins.maximizer")
+require("plugins.extras")
 

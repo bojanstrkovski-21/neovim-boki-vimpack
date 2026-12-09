@@ -140,3 +140,12 @@ require('kanagawa').setup({
 })
 
 
+-- desert/evening: blend empty rows and tabline fill into the window background
+vim.api.nvim_create_autocmd("ColorScheme", {
+    pattern = { "desert", "evening" },
+    callback = function()
+        local normal = vim.api.nvim_get_hl(0, { name = "Normal", link = false })
+        vim.api.nvim_set_hl(0, "EndOfBuffer", { fg = normal.bg, bg = "NONE" })
+        vim.api.nvim_set_hl(0, "TabLineFill", { bg = normal.bg })
+    end,
+})
